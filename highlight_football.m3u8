@@ -5,23 +5,35 @@
 #EXT-X-MEDIA-SEQUENCE:0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/2Xy5k8E.png" group-title="FPT Play Sports" radio="true", 🔴 LIVE | Highlight: Thanh Hóa vs Thành Phố Đồng Nai
-https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ULWh6dTVrM2tlQ0Y1UzBNdHExQ3VJTjZZbzBuVXNLcGFSYUlwQl9JT1puSjdMVTN1RlBNVUNyT3VnXzJaTzJIVm1ieklkSzBKV3Y3azV3?oc=5
-
 #EXTINF:-1 tvg-logo="https://i.imgur.com/2Xy5k8E.png" group-title="FPT Play Sports" radio="true", 🔴 LIVE | HIGHLIGHT BAYERN MUNICH - HÀNH TRÌNH CHAMPIONS LEAGUE 23/24 | FPT BÓNG ĐÁ
 https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YQUFLb0Z1ZkhnQ0ZnSFV5RlJic1JNU3dkYm5JRWVwblZwMms3YzZaZDA2S3NqX1E3MmY0YnJSNmVrdVpKUmg4RVFZM0VMdkRxRnZiVi1R?oc=5
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/2Xy5k8E.png" group-title="FPT Play Sports" radio="true", 🔴 LIVE | HIGHLIGHT BARCELONA | HÀNH TRÌNH CHAMPIONS LEAGUE 23/24 | FPT BÓNG ĐÁ
 https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FV3BlWWRZSkNqLWJmQ0d4ZmF6ZEl4VU9lNkNRMTRvZ1pVLVBvRWFLbkw1V2tGbnRzaElJWmZfOHczZTQwY1ZKeVZsakNsU093cldxZHF3?oc=5
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/2Xy5k8E.png" group-title="FPT Play Sports" radio="true", 🔴 LIVE | HIGHLIGHT VINICIUS - CẦU THỦ XUẤT SẮC NHẤT CHAMPIONS LEAGUE 23/24 | FPT BÓNG ĐÁ
-https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhbExLc1hURG5wekg2T3l2dDVScExTZFZNSk4wMVB4d1loOXl5Y3dXUUNmN1pkWDhjaktYb2hWdXF5VWlGMTRzeFF5elFxdUlDVURIMF9n?oc=5
-
 #EXTINF:-1 tvg-logo="https://i.imgur.com/2Xy5k8E.png" group-title="FPT Play Sports" radio="true", 🔴 LIVE | HIGHLIGHT MAN CITY: HÀNH TRÌNH CHAMPIONS LEAGUE 23/24 | FPT BÓNG ĐÁ
 https://news.google.com/rss/articles/CBMiVkFVX3lxTE5lNDh4RUV0dHhSNXRtbWxldUg5eHhKazNZNmN0WndFbHFncHMzWHdlNHdlNWthdGd0c25vekJQRkxMLWZfSGdsMkttTUNnMW9laU5VSk93?oc=5
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/R3Z5k8E.png" group-title="TV360 Thể Thao" radio="true", 🔴 LIVE | 39 tuổi mà Messi bứt tốc nhanh cỡ này 😳 #tv360 #tv360thethao #xemtheocachcuaban #highlights
-https://news.google.com/rss/articles/CBMiVEFVX3lxTE5laExsSFM1emowV0ZybjZFaTVKVE12cGtCcVBIN0lvWFNEelUtV2FIOUo1ZXNNUnROd19KR1pQQXFLNFRzRk1rNUxpd3hjV25Bb0lsUw?oc=5
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2Xy5k8E.png" group-title="FPT Play Sports" radio="true", 🔴 LIVE | HIGHLIGHT: CAMPUCHIA - TIMOR-LESTE: KỊCH TÍNH KHÔNG TƯỞNG, LOẠT PENALTY NGHẸT THỞ | FPT BÓNG ĐÁ VIỆT
+https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzTEtlM3NKbHJfN3F1bEhVUmt1MUY5dEMxVUxIU2JZcU1MWlBGVEhjS0hxeWxlWDR3dXVsU3BHcVBRWWhZcEpfWlNDTFlCOVNwMUNhTVF3?oc=5
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2Xy5k8E.png" group-title="FPT Play Sports" radio="true", 🔴 LIVE | HIGHLIGHT CAMPUCHIA - SINGAPORE: NGỠ NGÀNG SIÊU PHẨM PHÚT BÙ GIỜ | AFF CUP 2026
+https://news.google.com/rss/articles/CBMiVkFVX3lxTE1iS2d0NFl2d1dXdGloWmNxUDU1Xy05T2xqb01RVEpUcU1renlERUdqTjJ2QlpSNVNPQWZwZ0FjSDJ4S2xXbzFWQzZKc2RnNGJpQl9SWFV3?oc=5
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/R3Z5k8E.png" group-title="TV360 Thể Thao" radio="true", 🔴 LIVE | HIGHLIGHT PHÁP - ANH: ĐẠI TIỆC THỊNH SOẠN, MÃN NHÃN VỚI 10 BÀN THẮNG | WORLD CUP 2026
+https://news.google.com/rss/articles/CBMifEFVX3lxTFBaRmJiYmtGV09CT3ZNX1ZKUkF1QW1pV0w2eGh2U2t1YzNoNDZZNDNwZDFySVItZGpvNklBSTVnM2lkTTFJOXhQQ1U3SFlfX1VDRG5ReFJ4NTRUUU5QQkZaU0NCRlhtYktVelpKUWRQd2ZjWnpDeXdWMWRXMXI?oc=5
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/R3Z5k8E.png" group-title="TV360 Thể Thao" radio="true", 🔴 LIVE | Highlight H.Beer-Sheva - Sabah | Play-off Champions League 26-27
+https://news.google.com/rss/articles/CBMiVEFVX3lxTFBObHdtZGxJeEtLZ25fX2NIMnI3Rk1zQ3lfMHg3Q3JiaHFuQUQwWU82UkljeDUyS0Jkbi1jYkxJMHNZUmRSQzJkU2F4U0QwSHhpYW44OA?oc=5
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/R3Z5k8E.png" group-title="TV360 Thể Thao" radio="true", 🔴 LIVE | Highlight | PSG - Arsenal | Chấm phạt đền định mệnh | CHAMPIONS LEAGUE 25-26
+https://news.google.com/rss/articles/CBMiVEFVX3lxTE9tNXVXTE5hc0NWU3FMZFA0OGtmOE1sZHNjUFo1Vm1BZlcwdVhIbjZyZVM0MHZobUtkVHBRQlRUTEpKOHdFYWVKZEYxMFVJemJaWURWUQ?oc=5
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/R3Z5k8E.png" group-title="TV360 Thể Thao" radio="true", 🔴 LIVE | Xavi Espart cứng quá 💀 #Championsleague #Tv360 #Tv360thethao #Xemtheocachcuaban #Highlights
+https://news.google.com/rss/articles/CBMiVEFVX3lxTE1XUHhaY0VDZFRRZGktWUtvUU9hT1VNM1BWY3VyM1dFQU1iWHdFcW55ZHllRmlKTDVqYUZBNkpaRXkxcTNPT056OWdMbk5EWEd3WERXQQ?oc=5
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/R3Z5k8E.png" group-title="TV360 Thể Thao" radio="true", 🔴 LIVE | Nhạc nào Harry Kane cũng nhảy 😲 #championsleague #tv360 #tv360thethao #highlights
+https://news.google.com/rss/articles/CBMiVEFVX3lxTE9xWHZhVW5FaDhNRS1GX0tFb1NiamhOT1FtWnNGTHBGSmJMQnJoNGxURF9hQnBMVGdya1NKVTNCMWJHM0w4ZFNseDlVR2N3ZnhQcHphYQ?oc=5
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/K4Z5k8E.png" group-title="MyTV Bóng Đá" radio="true", 🔴 LIVE | Highlight MyTV HSB 2025
 https://news.google.com/rss/articles/CBMifEFVX3lxTE5WZWZjdHg0WkpsSFFjZWRPcVIyaWJiR0lzZUxaY0x0RU9TQXlsR3c1ekdVSFVBWUdqZHQzUW1HQkRmbWZMNmxSQnRaclhSY3dNejloR1F2MmRoaFd5M2ljZGlhUnBjQkFzS3VRaXVDNEI4ME9EWnpmaGV2eFY?oc=5
@@ -41,15 +53,15 @@ https://news.google.com/rss/articles/CBMiVkFVX3lxTE1wdml3QW9kTGFyVzlGLWlWdU5wVzY
 #EXTINF:-1 tvg-logo="https://i.imgur.com/L6Z5k8E.png" group-title="FIFA Official Highlights" radio="true", 🔴 LIVE | Vietnam v New Zealand | HIGHLIGHTS | FIFA U-17 World Cup 2026
 https://news.google.com/rss/articles/CBMiVkFVX3lxTE51U0ZZT2EyT1pDWjBlWVRQc2QtMjRvLTNFRjhvTkJmY0E2eENPalBQdklldWNFOXIxUFdMWXNEY3ZuRW9DS3Y1VG94eElkWUhiX2VYVGVB?oc=5
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/L6Z5k8E.png" group-title="FIFA Official Highlights" radio="true", 🔴 LIVE | HIGHLIGHTS U17 UZBEKISTAN - U17 JAMAICA: HIỆP 2 HỦY DIỆT, THẾ TRẬN ĐỔI CHIỀU | U17 WORLD CUP 2026
-https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Yak9NaW83a2FIQzNjTzZZd2QxVklPNkZJRGozdW50ZEVrTnEzY1BfU1d2TXRObDdPUmJTR3AxMUlQZjJLaF9kVTFodlp5VFRIMlBUY0hB?oc=5
-
 #EXTINF:-1 tvg-logo="https://i.imgur.com/L6Z5k8E.png" group-title="FIFA Official Highlights" radio="true", 🔴 LIVE | HIGHLIGHTS FIFA U17 WORLD CUP 2026
 https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ENzg2RjRPN084bjdSYmZhTzVxRHBQckxiY0liREE3dGZTYmJlVHNtNkVlcGVhXzVQT1VpeWh1c3hCVXZmN3YteDNQLS15SHFvZHJva19jaUdpQWFOb1I2Vg?oc=5
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/L6Z5k8E.png" group-title="FIFA Official Highlights" radio="true", 🔴 LIVE | HIGHLIGHTS U17 PHÁP VS U17 HAITI | BẢN LĨNH ỨNG VIÊN | FIFA U17 WORLD CUP 2026
 https://news.google.com/rss/articles/CBMiVkFVX3lxTE00SWpCMlgwcFUwR3FGTjFHWDZiZkF4Z0dibzQyY1ZRbGlfblJJaDZXRzkyQVRtMGN1S2V4SEZlNlFCT00tZDRUWjMtYzdKVXhqanpOWkhB?oc=5
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/L6Z5k8E.png" group-title="FIFA Official Highlights" radio="true", 🔴 LIVE | HIGHLIGHTS U17 PHÁP VS U17 HAITI | KHẲNG ĐỊNH VỊ THẾ | FIFA U17 WORLD CUP 2026
-https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pa3dYRjZHWmpucXl5RlNjUVVVQjBaVUgzRmZucUVWVDVJLUFhbjc5NWdXN2ctYVBEcXhWQ2VDWG9NNzAwZFBlX01XSDVvd2JYNGNDc0N3?oc=5
+#EXTINF:-1 tvg-logo="https://i.imgur.com/L6Z5k8E.png" group-title="FIFA Official Highlights" radio="true", 🔴 LIVE | HIGHLIGHTS U17 MALI VS U17 NEW ZEALAND | 3 ĐIỂM DỄ DÀNG | FIFA U17 WORLD CUP 2026
+https://news.google.com/rss/articles/CBMiVkFVX3lxTFBFMWpTQ1R4WFAyZkpHcjFCd0JuRVNiWmxiendRaU9SbEZETXNOWDRtdEJSU3ZweXZZdWlLWnlWa25oVE84WkxWWFpieXlIYXZGdkNFZGFn?oc=5
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/L6Z5k8E.png" group-title="FIFA Official Highlights" radio="true", 🔴 LIVE | HIGHLIGHTS U17 QATAR VS U17 PANAMA | KỊCH TÍNH ĐẾN PHÚT CUỐI | FIFA U17 WORLD CUP 2026
+https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MdHZHZlRyOEdDdGpOTlZXME5HS2ZYVDFCanljNk5RdHYwZmp2djhqWUlMVVFyWXFpT3QwTzFSWW1VYkpZdVJNVXVaRDBIcnd0TVEzZkRB?oc=5
 
