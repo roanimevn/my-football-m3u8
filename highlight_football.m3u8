@@ -5,6 +5,9 @@
 #EXT-X-MEDIA-SEQUENCE:0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2Xy5k8E.png" group-title="FPT Play Sports" radio="true", 🔴 LIVE | HIGHLIGHT | VSC-S1 | CHUNG KẾT: HIỆP HÒA GROUP vs DU LỊCH
+https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jLVE4a0lPVWZsN3BhQ3BWYWtlUHJiRmxJMDgyVXFib1JueGZ5OHhTc1lQdlczRWxWZEJPWHhRR1dMdlNIejQ2b1JhTjc3MmNCYTJpbTlB?oc=5
+
 #EXTINF:-1 tvg-logo="https://i.imgur.com/2Xy5k8E.png" group-title="FPT Play Sports" radio="true", 🔴 LIVE | HIGHLIGHT BAYERN MUNICH - HÀNH TRÌNH CHAMPIONS LEAGUE 23/24 | FPT BÓNG ĐÁ
 https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YQUFLb0Z1ZkhnQ0ZnSFV5RlJic1JNU3dkYm5JRWVwblZwMms3YzZaZDA2S3NqX1E3MmY0YnJSNmVrdVpKUmg4RVFZM0VMdkRxRnZiVi1R?oc=5
 
@@ -16,9 +19,6 @@ https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhbExLc1hURG5wekg2T3l2dDVScEx
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/2Xy5k8E.png" group-title="FPT Play Sports" radio="true", 🔴 LIVE | HIGHLIGHT ASTON VILLA - HÀNH TRÌNH EUROPA CONFERENCE LEAGUE 23/24 | FPT BÓNG ĐÁ
 https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNLWRPbEZDSkpfckZjSmVrVWsyN2NEdjBqdGlOOTBzN1JzMkt0aG5Yc0FKMXVGaGhDVkQxY2UybG1ncGRtSzlkSzhMSWYyM1lidDMwenJR?oc=5
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/2Xy5k8E.png" group-title="FPT Play Sports" radio="true", 🔴 LIVE | HIGHLIGHT MAN CITY: HÀNH TRÌNH CHAMPIONS LEAGUE 23/24 | FPT BÓNG ĐÁ
-https://news.google.com/rss/articles/CBMiVkFVX3lxTE5lNDh4RUV0dHhSNXRtbWxldUg5eHhKazNZNmN0WndFbHFncHMzWHdlNHdlNWthdGd0c25vekJQRkxMLWZfSGdsMkttTUNnMW9laU5VSk93?oc=5
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/R3Z5k8E.png" group-title="TV360 Thể Thao" radio="true", 🔴 LIVE | HIGHLIGHT PHÁP - ANH: ĐẠI TIỆC THỊNH SOẠN, MÃN NHÃN VỚI 10 BÀN THẮNG | WORLD CUP 2026
 https://news.google.com/rss/articles/CBMifEFVX3lxTFBaRmJiYmtGV09CT3ZNX1ZKUkF1QW1pV0w2eGh2U2t1YzNoNDZZNDNwZDFySVItZGpvNklBSTVnM2lkTTFJOXhQQ1U3SFlfX1VDRG5ReFJ4NTRUUU5QQkZaU0NCRlhtYktVelpKUWRQd2ZjWnpDeXdWMWRXMXI?oc=5
@@ -59,6 +59,6 @@ https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ENzg2RjRPN084bjdSYmZhTzVxRHB
 #EXTINF:-1 tvg-logo="https://i.imgur.com/L6Z5k8E.png" group-title="FIFA Official Highlights" radio="true", 🔴 LIVE | HIGHLIGHTS U17 PHÁP VS U17 HAITI | BẢN LĨNH ỨNG VIÊN | FIFA U17 WORLD CUP 2026
 https://news.google.com/rss/articles/CBMiVkFVX3lxTE00SWpCMlgwcFUwR3FGTjFHWDZiZkF4Z0dibzQyY1ZRbGlfblJJaDZXRzkyQVRtMGN1S2V4SEZlNlFCT00tZDRUWjMtYzdKVXhqanpOWkhB?oc=5
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/L6Z5k8E.png" group-title="FIFA Official Highlights" radio="true", 🔴 LIVE | HIGHLIGHTS FIFA U17 WORLD CUP 2026
-https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QX25ITWFqWng4c1JqSXFBbTRyM0JXUDl6cXB5M0pEVHJEM0J6NVVjU0JsT0RONDJkV3N4b2h3eG5HNmN1SlBxTGtXa3ZuMzJaRmxOZXlKOUd0MV81U2Q3aQ?oc=5
+#EXTINF:-1 tvg-logo="https://i.imgur.com/L6Z5k8E.png" group-title="FIFA Official Highlights" radio="true", 🔴 LIVE | HIGHLIGHTS U17 PHÁP VS U17 HAITI | KHẲNG ĐỊNH VỊ THẾ | FIFA U17 WORLD CUP 2026
+https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pa3dYRjZHWmpucXl5RlNjUVVVQjBaVUgzRmZucUVWVDVJLUFhbjc5NWdXN2ctYVBEcXhWQ2VDWG9NNzAwZFBlX01XSDVvd2JYNGNDc0N3?oc=5
 
